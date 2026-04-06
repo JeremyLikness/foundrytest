@@ -1,0 +1,5 @@
+{
+  "appHost": {
+    "path": "ClaimsAgent.AppHost/ClaimsAgent.AppHost.csproj"
+  }
+}
